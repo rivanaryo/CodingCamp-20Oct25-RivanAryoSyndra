@@ -1,0 +1,710 @@
+/* Styling Global dan Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    /* padding: 0; */
+}
+
+/* Jarak untuk fixed navbar */
+.spacing {
+    height: 70px; /* Sesuaikan dengan tinggi navbar */
+}
+
+/* -------------------------------------- */
+/* Navbar */
+/* -------------------------------------- */
+.navbar {
+    width: 100%;
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #ddd;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+.container-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container-nav img {
+    display: block;
+}
+
+.container-nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.container-nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.container-nav ul li a:hover {
+    color: #007bff;
+}
+
+/* -------------------------------------- */
+/* Section Styling Umum */
+/* -------------------------------------- */
+section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Landing Page */
+.landing-page {
+    text-align: center;
+}
+
+.container-land {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.container-land h1 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.container-land p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+.container-land img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Headquarter Section */
+.headquarter {
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.container-head{
+    display: flex;
+    justify-content: space-around;
+}
+
+.container-head h2 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.icon-group {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.icon-item {
+    text-align: center;
+}
+
+.icon-placeholder {
+    font-size: 3em;
+    margin-bottom: 5px;
+}
+
+.description {
+    color: #555;
+}
+
+
+/* -------------------------------------- */
+/* Message Us Section (Form & Output) */
+/* -------------------------------------- */
+.messageUs {
+    display: flex;
+    gap: 5%;
+    align-items: flex-start;
+    padding: 60px 20px;
+}
+
+.message-form-container {
+    flex: 1;
+    min-width: 400px;
+}
+
+.message-form-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    align-items: flex-start;
+}
+
+.form-group label, .form-group p {
+    min-width: 120px;
+    padding-top: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.input-gender .radio-options {
+    display: flex;
+    gap: 15px;
+    margin-left: 10px;
+    align-self: center;
+}
+
+.input-gender input[type="radio"] {
+    margin-left: 0;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Output Message */
+.outputMessage {
+    flex: 1;
+    min-width: 400px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.outputMessage h3 {
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    color: #007bff;
+}
+
+/* Styling setiap baris output */
+.messageTime,
+.messageName,
+.messageDate,
+.messageGender,
+.message {
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px dotted #eee;
+}
+
+.messageTime h4,
+.messageName h4,
+.messageDate h4,
+.messageGender h4,
+.message h4 {
+    min-width: 150px;
+    font-weight: normal;
+    color: #555;
+    margin: 0;
+}
+
+.message p {
+    flex-grow: 1;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+.portfolio {
+            background-color: var(--light-bg);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .portfolio-item {
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: left;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .portfolio-content {
+            padding: 20px;
+        }
+
+        .portfolio-content h3 {
+            color: var(--primary-color);
+            font-size: 1.5em;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-content p {
+            color: #555;
+            font-size: 0.95em;
+            margin-bottom: 20px;
+        }
+
+        .portfolio-content .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .portfolio-content .btn:hover {
+            background-color: #a0522d; /* Warna cokelat yang lebih gelap */
+        }
+        
+        .btn-view-all {
+            margin-top: 40px;
+            display: inline-block;
+            padding: 12px 30px;
+            font-size: 1.1em;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            border-radius: 30px;
+            text-decoration: none;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .btn-view-all:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------------------------- */
+/* MEDIA QUERIES UNTUK RESPONSIVITAS */
+/* -------------------------------------- */
+
+/* Untuk layar sedang (Tablet) - Lebar max 992px */
+@media (max-width: 992px) {
+    .container-nav ul {
+        gap: 15px; /* Kurangi jarak antar menu */
+    }
+
+    .headquarter .icon-group {
+        flex-wrap: wrap; /* Izinkan icon group turun baris */
+        gap: 20px;
+    }
+
+    .messageUs {
+        flex-direction: column; /* Ubah tata letak form menjadi kolom */
+        align-items: center;
+    }
+
+    .message-form-container,
+    .outputMessage {
+        min-width: 90%; /* Ambil 90% lebar container */
+        margin: 15px 0;
+    }
+}
+
+/* Untuk layar kecil (Ponsel) - Lebar max 768px */
+@media (max-width: 768px) {
+    /* Navbar */
+    .container-nav {
+        flex-direction: column; /* Logo dan menu turun baris */
+        align-items: flex-start;
+        padding-bottom: 10px;
+    }
+
+    .container-nav nav {
+        width: 100%;
+    }
+
+    .container-nav ul {
+        flex-direction: column; /* Menu list ke bawah */
+        gap: 5px;
+        margin-top: 10px;
+    }
+
+    /* Spacing perlu diperbesar karena navbar lebih tinggi */
+    .spacing {
+        height: 180px; 
+    }
+
+    /* Landing Page */
+    .container-land h1 {
+        font-size: 1.8em;
+    }
+
+    /* Form */
+    .form-group {
+        flex-direction: column; /* Label di atas input */
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .form-group label, .form-group p {
+        min-width: auto;
+    }
+    
+    .form-group input[type="text"],
+    .form-group input[type="date"],
+    .form-group textarea,
+    button {
+        width: 100%;
+    }
+
+    .input-gender .radio-options {
+        flex-wrap: wrap;
+    }
+
+    /* Output Message */
+    .outputMessage {
+        padding: 15px;
+    }
+    
+    .messageTime, .messageName, .messageDate, .messageGender, .message {
+        flex-direction: column; /* Output info turun baris */
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .messageTime h4, .messageName h4, .messageDate h4, .messageGender h4, .message h4 {
+        font-size: 1em;
+        font-weight: bold;
+        color: #333;
+        min-width: auto;
+    }
+    
+    .message p {
+        font-weight: normal;
+        margin-left: 10px;
+    }
+}
+
+
+/* Profile Section */
+/* Styling untuk Our Profile Section */
+.our-profile {
+    padding: 60px 20px;
+    background-color: #f9f9f9; /* Warna latar belakang yang lembut */
+    text-align: center;
+}
+
+.container-profile {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.our-profile h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #b3a0a0; /* Garis bawah dekoratif */
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.profile-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.mission-vision, .company-story {
+    flex: 1;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.mission-vision h3, .company-story h3 {
+    color: #5d4a3a; /* Warna cokelat untuk subjudul */
+    margin-top: 0;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.mission-vision ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.mission-vision li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Styling untuk Key Facts */
+.key-facts {
+    margin-top: 40px;
+}
+
+.key-facts h3 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+.facts-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+}
+
+.fact-item {
+    padding: 20px;
+    flex-basis: 30%; /* Mengatur lebar item fakta */
+    min-width: 150px;
+}
+
+.fact-number {
+    font-size: 3em;
+    font-weight: bold;
+    color: #8B4513; /* Warna cokelat tua */
+    margin-bottom: 5px;
+}
+
+.fact-label {
+    font-size: 1em;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* Portofolio Section */
+/* Styling untuk Portfolio Page */
+.portfolio {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #f9f9f9; /* Warna latar belakang ringan */
+}
+
+.container-port {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.portfolio .title {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.portfolio .subtitle {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* Grid Layout untuk Item Portofolio */
+.portfolio-grid {
+    display: grid;
+    /* Membuat 3 kolom di layar besar */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Styling untuk Setiap Item Portofolio */
+.portfolio-item {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px); /* Efek angkat saat hover */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 250px; /* Tinggi gambar seragam */
+    object-fit: cover; /* Memastikan gambar menutupi area tanpa terdistorsi */
+    display: block;
+}
+
+.portfolio-item h3 {
+    font-size: 1.5em;
+    color: #4a5a2a; /* Warna hijau khas flora */
+    margin: 15px 15px 5px;
+}
+
+.portfolio-item p {
+    color: #555;
+    padding: 0 15px 10px;
+    font-size: 0.95em;
+}
+
+.portfolio-item .category {
+    display: inline-block;
+    background-color: #e0e6d5; 
+    color: #4a5a2a;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 0.8em;
+    font-weight: 600;
+    margin: 0 15px 15px;
+}
+
+/* Call to Action (CTA) di Portofolio */
+.cta-port {
+    font-size: 1.3em;
+    color: #333;
+}
+
+.cta-port a {
+    color: #4a5a2a; /* Warna tautan */
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.cta-port a:hover {
+    color: #7c905b;
+    text-decoration: underline;
+}
+
+
+/* Responsiveness untuk Portofolio */
+@media (max-width: 992px) {
+    /* Dari 3 kolom menjadi 2 kolom */
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    /* Dari 2 kolom menjadi 1 kolom di layar HP */
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio {
+        padding: 50px 0;
+    }
+}
+
+/* Menambahkan sedikit CSS untuk menu aktif di navbar */
+.navbar nav ul li.active a {
+    font-weight: bold;
+    color: #4a5a2a; /* Warna yang menonjol untuk menandai halaman aktif */
+    border-bottom: 2px solid #4a5a2a;
+    padding-bottom: 3px;
+}
+
+
+
+
+
+/* Media Query untuk tampilan responsif */
+@media (max-width: 768px) {
+    .profile-content {
+        flex-direction: column;
+    }
+
+    .fact-item {
+        flex-basis: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+
+
